@@ -17,6 +17,8 @@
   * Same reason as above
 * **Code:**
   * clumsy and unstructured code flow
+* **Clumsy Graph:**
+  * This occurs when there are no traffic routes for the selected protocol. Graph has huge nodes displayed
 
 * **Current Fix in rare occasions:** 
   * If any of the above issue occurs the progress bar keeps running and no output is generated, a restart of the app would be required.
