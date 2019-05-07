@@ -38,7 +38,7 @@ Given a Pcap File, plot a network diagram displaying hosts in the network, netwo
 
 ## Block Diagram
 
-
+![BlockDiag](https://srinivas11789.github.io/PcapXray/Samples/block_diagram.png)
 
 ## Method or Process Description
 
@@ -131,7 +131,7 @@ Given a Pcap File, plot a network diagram displaying hosts in the network, netwo
  
 ## Challenges
 
-* ** Unstability of the TK GUI**
+* **Unstability of the TK GUI**
   - Decision on the GUI between Django and TK, settled upon tk for a simple local interface, but the unstability of the tk gui caused a number of problems
 * **Graph Plotting**
   - Plotting a proper network graph which is readable from the data obtained was quite an effort, used different libraries to arrive at one.
