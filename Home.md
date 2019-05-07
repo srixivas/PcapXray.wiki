@@ -45,12 +45,6 @@ Tool Highlights:
 * Performing the steps in `run.sh` file manually would work to launch the tool via docker (I can help with errors)
 * Running `run.sh` scripts is an attempt to automate (would not work 100 percent)
   - tested on mac and linux - will be better soon!...
- 
-### PcapXray 2.0 
-* Includes zoom feature 
-* Improves usability with a Browse files feature
-* Report directory fixes for graph images
-* Includes some bug fixes
 
 ### Immediate Future Tasks: (Target: 3.0)
 
