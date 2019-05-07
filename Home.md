@@ -10,9 +10,9 @@ Welcome to the PcapXray wiki!
 
 ### Problem:
 * Investigation of a Pcap file takes a long time given initial glitch to start the investigation
-*	Faced by every forensics investigator and anyone who is analyzing the network
+* Faced by every forensics investigator and anyone who is analyzing the network
 
-* Location: https://github.com/Srinivas11789/PcapXray
+* _**Location:**_ https://github.com/Srinivas11789/PcapXray
 
 ### Solution: Speed up the investigation process
 * Make a network diagram with the following features from a Pcap file
