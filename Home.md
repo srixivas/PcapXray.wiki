@@ -31,58 +31,11 @@ Tool Highlights:
 ![Alt text](https://srinivas11789.github.io/PcapXray/Samples/screen1_2_4.png?raw=true)
 
 ### Components:
-*	Network Diagram 
+* Network Diagram 
 * Device/Traffic Details and Analysis
 * Malicious Traffic Identification
 * Tor Traffic
 * GUI – a gui with options to upload pcap file and display the network diagram
-
-### Python Libraries Used:  - All these libraries are required for functionality
-* Tkinter and TTK – Install from pip or apt-get – Ensure Tkinter and graphviz is installed (Most Linux contain by default) 
-  * apt install python-tk
-  * apt install graphviz
-  * apt install python3-tk (for python3 support)
-  * Sometimes ImageTk errors are thrown in python3 env --> use apt install python3-pil python3-pil.imagetk
-* All these are included in the requirements.txt file
-  * Scapy – rdpcap to read the packets from the pcap file 
-  *	Ipwhois – to obtain whois information from ip
-  *	Netaddr – to check ip information type
-  *	Pillow – image processing library
-  *	Stem – tor consensus data fetch library
-  *	pyGraphviz – plot graph
-  *	Networkx – plot graph
-  *	Matplotlib – plot graph (not used as of now)
-
-### Getting started:
-* Clone the repository
-* pip install -r requirements.txt
-* python Source/main.py
-
-### Additional Information:
-* Tested on Linux
-* Options for Traffic include - Web (HTTP and HTTPS), Tor, Malicious, ICMP, DNS
- 
-### Challenges:
-  * Unstability of the TK GUI:
-    * Decision on the GUI between Django and TK, settled upon tk for a simple local interface, but the unstability of the tk gui caused a number of problems
-  * Graph Plotting:
-    * Plotting a proper network graph which is readable from the data obtained was quite an effort, used different libraries to arrive at one.
-  * Performance and Timing:
-    * The performance and timing of the total application was a big challenge with different data gathering and output generation
-
-### Known Bugs:
-* Memory Hogging
-  * Sometimes memory hogging occurs when lower RAM is present in the system as the data stored in the memory from the pcap file is huge
-  * Should be Fixed by moving data into a database than the memory itself
-* Race Condition
-  * Due to mainloop of the TK gui, other threads could undergo a race condition
-  * Should be fixed by moving to a better structured TK implementation or Web GUI
-* Tk GUI Unstability:
-  * Same reason as above
-* Code:
-  * clumsy and unstructured code flow
-
-*	Current Fix in rare occasions: If any of the above issue occurs the progress bar keeps running and no output is generated, a restart of the app would be required.
 
 ### Docker Containers of PcapXray
 * Dockerfile present in the root folder was used to build images
