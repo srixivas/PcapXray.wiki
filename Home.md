@@ -46,16 +46,6 @@ Tool Highlights:
 * Running `run.sh` scripts is an attempt to automate (would not work 100 percent)
   - tested on mac and linux - will be better soon!...
 
-### Immediate Future Tasks: (Target: 3.0)
-
-- Clean up code (beautify code base from being a prototype)
-- Report generation on unique folders for all assets of a packet capture
-- Suspicious activity detection
-- Support more pcap reader engine
-- Traffic support: ICMP, DNS
-- Known file type detection and Extract
-- Python2 and Python3
-
 ### Future:
 * Structured and clean code flow
 *	Change the database from JSON to sqlite or prominent database, due to memory hogging
