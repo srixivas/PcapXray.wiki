@@ -37,15 +37,6 @@ Tool Highlights:
 * Tor Traffic
 * GUI – a gui with options to upload pcap file and display the network diagram
 
-### Docker Containers of PcapXray
-* Dockerfile present in the root folder was used to build images
-* Already built docker images are found at dockerhub
-  - srinivas11789/pcapxray-1.0
-  - srinivas11789/pcapxray-2.2
-* Performing the steps in `run.sh` file manually would work to launch the tool via docker (I can help with errors)
-* Running `run.sh` scripts is an attempt to automate (would not work 100 percent)
-  - tested on mac and linux - will be better soon!...
-
 ### Future:
 * Structured and clean code flow
 *	Change the database from JSON to sqlite or prominent database, due to memory hogging
