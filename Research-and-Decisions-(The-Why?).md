@@ -1,4 +1,4 @@
-                                       `How did you solve the icing problem?`
+`How did you solve the icing problem?`
   
 This page is dedicated to the research for different problems and the decision made which has been boiled down to code.
 
