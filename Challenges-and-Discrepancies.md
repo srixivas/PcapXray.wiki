@@ -1,9 +1,9 @@
 ### Challenges:
-  * Unstability of the TK GUI:
+  * **Unstability of the TK GUI:**
     * Decision on the GUI between Django and TK, settled upon tk for a simple local interface, but the unstability of the tk gui caused a number of problems
-  * Graph Plotting:
+  * **Graph Plotting:**
     * Plotting a proper network graph which is readable from the data obtained was quite an effort, used different libraries to arrive at one.
-  * Performance and Timing:
+  * **Performance and Timing:**
     * The performance and timing of the total application was a big challenge with different data gathering and output generation
 
 ### Known Bugs:
