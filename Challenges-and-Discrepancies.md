@@ -22,3 +22,9 @@
 
 * **Current Fix in rare occasions:** 
   * If any of the above issue occurs the progress bar keeps running and no output is generated, a restart of the app would be required.
+
+* I expect a high quality code and PcapXray still needs a bunch of code refactor work! But the **Solution works!**, working to improvise. Having security fun!
+
+<p align="center">
+  <img width="300" height="300" src="https://media.giphy.com/media/U577BnA9lWCPK/giphy.gif">
+</p>
