@@ -32,4 +32,10 @@ This page is dedicated to the research for different problems and the decision m
     * Primary concern is to reduce loops (iteration of each packet) 
       - scapy: possibility to fork and avoid one O(n) iteration
 
+### Infinite Progress bar problem
+
+### HD Graph Resolution makes Tkinter Image load slower
+
+### Interactive Graph?
+
 If you have any better solution to any of the problems below, feel free to raise an issue/pull request.
