@@ -50,4 +50,7 @@ Tool Highlights:
 Just for Security Fun!
 
 ### Credits
+* Thanks for making it better,
+  - Professor Marc Budofsky
+  - Kevin Gallagher
 * Logo created with logomakr.com and www.inkscape.org
