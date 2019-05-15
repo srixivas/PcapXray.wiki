@@ -3,6 +3,30 @@
 * pip install -r requirements.txt
 * python Source/main.py
 
+### Setup 
+
+* Python 3
+
+```bash
+apt install python3-pip
+apt install python3-tk
+apt install graphviz
+apt install python3-pil python3-pil.imagetk
+pip3 install -r requirements.txt
+python3 Source/main.py
+```
+( Make sure to escalate privilege to allow file creations - Run with `sudo` )
+
+* Python 2
+
+```bash
+apt install python-tk
+apt install graphviz
+pip install -r requirements.txt
+python Source/main.py
+```
+( Make sure to escalate privilege to allow file creations - Run with `sudo` )
+
 ### Additional Information:
 * Tested on Linux
 * Options for Traffic include - Web (HTTP and HTTPS), Tor, Malicious, ICMP, DNS
@@ -24,4 +48,4 @@
   *	Matplotlib – plot graph (not used as of now)
  
 ### Demo
-![Alt text](https://srinivas11789.github.io/PcapXray/Samples/demo2_4.gif?raw=true)
+![Alt text](https://srinivas11789.github.io/PcapXray/Samples/demo2_5.gif?raw=true)
