@@ -38,7 +38,7 @@ This page is dedicated to the research for different problems and the decision m
 * Problem: Improve graph resolution to make things legible
 
 ### Interactive Graph Visualization
-* Tkinter with CefPython with some html/js magic - progress at cef branch
+* Tkinter with CefPython with some html/js magic - progress at cef branch (interactive_cef_work)
 * PyQt5 User Interface with VisPy
 
 If you have any better solution to any of the problems below, feel free to raise an issue/pull request.
