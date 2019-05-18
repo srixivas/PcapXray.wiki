@@ -1,4 +1,4 @@
-`How did you solve the icing problem?`
+IronMan: `How did you solve the icing problem?`
   
 This page is dedicated to the research for different problems and the decision made which has been boiled down to code.
 
@@ -35,7 +35,10 @@ This page is dedicated to the research for different problems and the decision m
 ### Infinite Progress bar problem
 
 ### HD Graph Resolution makes Tkinter Image load slower
+* Problem: Improve graph resolution to make things legible
 
-### Interactive Graph?
+### Interactive Graph Visualization
+* Tkinter with CefPython with some html/js magic - progress at cef branch
+* PyQt5 User Interface with VisPy
 
 If you have any better solution to any of the problems below, feel free to raise an issue/pull request.
