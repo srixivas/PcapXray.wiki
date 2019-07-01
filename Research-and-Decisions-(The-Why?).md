@@ -19,6 +19,8 @@ This page is dedicated to the research for different problems and the decision m
 
 ### Pcap Engine Support (Plan)
     * Pyshark
+      - Blocked by no Py2 support
+      - Similar problem: https://github.com/KimiNewt/pyshark/issues/303
     * Scapy
     * Pcapy
     * libpcap
@@ -38,7 +40,7 @@ This page is dedicated to the research for different problems and the decision m
 * Problem: Improve graph resolution to make things legible
 
 ### Interactive Graph Visualization
-* Tkinter with CefPython with some html/js magic - progress at cef branch (interactive_cef_work)
-* PyQt5 User Interface with VisPy
+* Tkinter with CefPython with some html/js magic - progress at cef branch (interactive_cef_work) + PyVis
+* PyQt5 User Interface with VisPy or PyVis
 
 If you have any better solution to any of the problems below, feel free to raise an issue/pull request.
