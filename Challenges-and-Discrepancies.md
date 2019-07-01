@@ -19,6 +19,10 @@
   * clumsy and unstructured code flow
 * **Clumsy Graph:**
   * This occurs when there are no traffic routes for the selected protocol. Graph has huge nodes displayed
+* **Unlimited Progress bar problem**
+  * GUI does not update and progress bar keeps going infinite.
+* **PyVis assert error with names having more than one .**
+  * Absolute path file name with 2 .s in the name would cause an error
 
 * **Current Fix in rare occasions:** 
   * If any of the above issue occurs the progress bar keeps running and no output is generated, a restart of the app would be required.
