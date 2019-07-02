@@ -48,4 +48,4 @@ python Source/main.py
   *	Matplotlib – plot graph (not used as of now)
  
 ### Demo
-![Alt text](https://srinivas11789.github.io/PcapXray/Samples/demo2_5.gif?raw=true)
+![Alt text](https://srinivas11789.github.io/PcapXray/Samples/demo2_6.gif?raw=true)
